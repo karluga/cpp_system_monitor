@@ -41,7 +41,7 @@ int main() {
     }
 
     glfwMakeContextCurrent(window);
-    glfwSwapInterval(1); // Enable V-Sync for your refresh rate
+    glfwSwapInterval(1); // Enable V-Sync for your devices refresh rate
 
     // -------------------------------------------------------------------------
     // STEP 2: Initialize Dear ImGui Context & Backends
@@ -98,8 +98,6 @@ int main() {
             ImGuiWindowFlags_NoResize;
 
         ImGui::Begin("System Monitor Dashboard", nullptr, windowFlags);
-
-        // Title
         ImGui::TextColored(BLUE, "C++ SYSTEM MONITOR DASHBOARD");
         ImGui::Separator();
 
