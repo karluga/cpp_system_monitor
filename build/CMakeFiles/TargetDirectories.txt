@@ -1,0 +1,10 @@
+C:/Users/kaarl/Desktop/GitHub/cpp_system_monitor/build/CMakeFiles/imgui_lib.dir
+C:/Users/kaarl/Desktop/GitHub/cpp_system_monitor/build/CMakeFiles/SystemMonitor.dir
+C:/Users/kaarl/Desktop/GitHub/cpp_system_monitor/build/CMakeFiles/edit_cache.dir
+C:/Users/kaarl/Desktop/GitHub/cpp_system_monitor/build/CMakeFiles/rebuild_cache.dir
+C:/Users/kaarl/Desktop/GitHub/cpp_system_monitor/build/_deps/glfw-build/CMakeFiles/edit_cache.dir
+C:/Users/kaarl/Desktop/GitHub/cpp_system_monitor/build/_deps/glfw-build/CMakeFiles/rebuild_cache.dir
+C:/Users/kaarl/Desktop/GitHub/cpp_system_monitor/build/_deps/glfw-build/src/CMakeFiles/glfw.dir
+C:/Users/kaarl/Desktop/GitHub/cpp_system_monitor/build/_deps/glfw-build/src/CMakeFiles/update_mappings.dir
+C:/Users/kaarl/Desktop/GitHub/cpp_system_monitor/build/_deps/glfw-build/src/CMakeFiles/edit_cache.dir
+C:/Users/kaarl/Desktop/GitHub/cpp_system_monitor/build/_deps/glfw-build/src/CMakeFiles/rebuild_cache.dir
